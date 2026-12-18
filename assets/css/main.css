@@ -216,7 +216,7 @@ body {
     align-items: center;
     width: 1260px;
     height: 480px;
-    background-image: url(assets/image/bg.png);
+    background-image: url(../assets/image/bg.png);
 
 }
 
@@ -306,7 +306,7 @@ body {
     margin-top: 190.5px;
     height: 300px;
     width: 1260px;
-    background-image: url(assets/image/advantage.png);
+    background-image: url(../assets/image/advantage.png);
 }
 
 .seven h2 {
